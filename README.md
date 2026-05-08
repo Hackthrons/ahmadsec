@@ -1,43 +1,6 @@
 <div align="center">
 
-<svg width="100%" viewBox="0 0 680 200" xmlns="http://www.w3.org/2000/svg">
-  <rect width="680" height="200" fill="#050f05"/>
-  <rect width="680" height="200" fill="none" stroke="#00ff41" stroke-width="1.5" opacity="0.25"/>
-  <g opacity="0.10" fill="#00ff41" font-family="Courier New, monospace" font-size="11">
-    <text x="10"  y="16">01001000 01000001 01000011 01001011</text>
-    <text x="10"  y="30">10100011 00110101 11010010 01101100</text>
-    <text x="400" y="16">NMAP -sV -O 192.168.1.0/24</text>
-    <text x="400" y="30">METASPLOIT &gt; exploit/multi/handler</text>
-    <text x="10"  y="185">$ sudo ./exploit.py --target 0.0.0.0 --port 4444</text>
-    <text x="400" y="185">WIRESHARK CAPTURE: 3,241 PACKETS</text>
-    <text x="10"  y="170">root@kali:~# ifconfig eth0 promisc</text>
-    <text x="400" y="170">BURPSUITE INTERCEPT: ON</text>
-  </g>
-  <g fill="#00ff41" font-family="Courier New, monospace" font-size="9" opacity="0.15">
-    <text x="60"  y="55">0xDEADBEEF</text>
-    <text x="180" y="75">#!/bin/bash</text>
-    <text x="540" y="55">nc -lvp 9001</text>
-    <text x="440" y="75">python3 -c 'import pty'</text>
-    <text x="60"  y="140">chmod +x payload.sh</text>
-    <text x="500" y="140">ssh root@10.0.0.1</text>
-    <text x="190" y="152">hashcat -m 0 hash.txt</text>
-  </g>
-  <line x1="10" y1="10" x2="30" y2="10" stroke="#00ff41" stroke-width="1" opacity="0.6"/>
-  <line x1="10" y1="10" x2="10" y2="30" stroke="#00ff41" stroke-width="1" opacity="0.6"/>
-  <line x1="650" y1="10" x2="670" y2="10" stroke="#00ff41" stroke-width="1" opacity="0.6"/>
-  <line x1="670" y1="10" x2="670" y2="30" stroke="#00ff41" stroke-width="1" opacity="0.6"/>
-  <line x1="10" y1="190" x2="30" y2="190" stroke="#00ff41" stroke-width="1" opacity="0.6"/>
-  <line x1="10" y1="170" x2="10" y2="190" stroke="#00ff41" stroke-width="1" opacity="0.6"/>
-  <line x1="650" y1="190" x2="670" y2="190" stroke="#00ff41" stroke-width="1" opacity="0.6"/>
-  <line x1="670" y1="170" x2="670" y2="190" stroke="#00ff41" stroke-width="1" opacity="0.6"/>
-  <text x="48" y="72" font-family="Courier New, monospace" font-size="10" fill="#00ff41" opacity="0.55">root@kali:~#</text>
-  <circle cx="618" cy="49" r="3" fill="#39ff14" opacity="0.9"/>
-  <text x="556" y="53" font-family="Courier New, monospace" font-size="9" fill="#00ff41" opacity="0.5">STATUS</text>
-  <text x="556" y="162" font-family="Courier New, monospace" font-size="9" fill="#00ff41" opacity="0.4">[ ONLINE ]</text>
-  <text x="340" y="108" text-anchor="middle" font-family="Courier New, monospace" font-size="48" font-weight="700" fill="none" stroke="#00ff41" stroke-width="0.8" opacity="0.2" letter-spacing="6">AHMAD SALEEM</text>
-  <text x="340" y="106" text-anchor="middle" font-family="Courier New, monospace" font-size="48" font-weight="700" fill="#00ff41" letter-spacing="4">AHMAD SALEEM</text>
-  <text x="340" y="135" text-anchor="middle" font-family="Courier New, monospace" font-size="14" fill="#39ff14" letter-spacing="3" opacity="0.9">[ CYBERSECURITY · ETHICAL HACKER · CTF PLAYER ]</text>
-</svg>
+<img src="./banner.png" width="100%" alt="Ahmad Saleem - Cybersecurity Enthusiast | Ethical Hacker | CTF Player"/>
 
 </div>
 
@@ -220,19 +183,6 @@
 
 ### 🔐 *"Security is not a product, but a process. Keep learning. Keep breaking. Keep building."*
 
-<svg width="100%" viewBox="0 0 680 60" xmlns="http://www.w3.org/2000/svg">
-  <rect width="680" height="60" fill="#050f05"/>
-  <line x1="0" y1="0" x2="680" y2="0" stroke="#00ff41" stroke-width="1" opacity="0.4"/>
-  <g fill="#00ff41" font-family="Courier New, monospace" font-size="9" opacity="0.18">
-    <text x="20" y="20">01001000 01000001 01000011 01001011</text>
-    <text x="420" y="20">NMAP -sV -O 192.168.1.0/24</text>
-    <text x="20" y="35">root@kali:~# ./ahmadsec --mode=learn</text>
-    <text x="420" y="35">BURPSUITE · METASPLOIT · WIRESHARK</text>
-  </g>
-  <text x="340" y="50" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#00ff41" opacity="0.6" letter-spacing="2">[ KEEP LEARNING · KEEP BREAKING · KEEP BUILDING ]</text>
-  <line x1="10" y1="58" x2="30" y2="58" stroke="#00ff41" stroke-width="1" opacity="0.5"/>
-  <line x1="650" y1="58" x2="670" y2="58" stroke="#00ff41" stroke-width="1" opacity="0.5"/>
-  <circle cx="340" cy="58" r="2" fill="#39ff14" opacity="0.6"/>
-</svg>
+<img src="./footer.png" width="100%" alt="footer"/>
 
 </div>
